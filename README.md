@@ -29,6 +29,9 @@ and a habit of building tools for problems I actually have.
 - **[EcoCart](https://github.com/Siddigz/EcoCart)** · 🏆 *Best AI for Environmental Impact, AGI
   Ventures Canada Hackathon 3.0*: a shopping extension that gives products an AI EcoScore and
   suggests more sustainable Amazon alternatives.
+- **[StudyBuddy](https://github.com/Siddigz/StudyBuddy)** · 🏆 *Campus Pet Peeve track winner, BYOB
+  2026*: a web app that finds Carleton students a place to study between classes and tells them when
+  to leave for the next one. [Live app](https://studybuddy-campus.vercel.app/)
 - **[PDF-merger](https://github.com/Siddigz/PDF-merger)**: a FastAPI web app to drag, drop, reorder
   and merge PDFs.
 
