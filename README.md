@@ -6,7 +6,7 @@
 </p>
 
 I build software end to end, from backend services and data pipelines to developer tools, and I care
-about making it measurably faster and more reliable. Two internships at Ciena, two hackathon awards,
+about making it measurably faster and more reliable. Two internships at Ciena, three hackathon awards,
 and a habit of building tools for problems I actually have.
 
 ### 💼 Experience
