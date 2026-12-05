@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Siddig 👋</h1>
 
 <p align="center">
-  Software engineer · CS (Software Engineering stream) @ Carleton University · 2× Software Intern @ Ciena<br>
+  Software engineer · CS @ Carleton University · 2× Software Intern @ Ciena<br>
   <a href="https://siddigz.com">siddigz.com</a> · <a href="https://www.linkedin.com/in/siddigz/">LinkedIn</a>
 </p>
 
